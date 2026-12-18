@@ -118,19 +118,20 @@ header {
     background-color:#EC4899;
     color: #ffffff;
 }
-
-.primary-btn:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 5px 20px #f755dc55;
+.primary-btn:hover{
+     background-color:#f01985;
 }
 
 .secondary-btn {
-    border: 1px solid #A855F7;
+   
     color: #ffffff;
+     background: #A855F7;
 }
 
 .secondary-btn:hover {
-    background: #A855F7;
+   
+    color: #ffffff;
+     background: #8c20f1;
 }
 
 /* Avatar */
